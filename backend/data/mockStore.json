@@ -1,0 +1,62 @@
+{
+  "users": [
+    {
+      "_id": "mock_1777775125046",
+      "email": "alice@example.com",
+      "name": "Alice",
+      "password": "$2a$10$I3FMF3K6G7NkKcoImrz9.OlAcKubVwePhfSLTmhrIc9y0.1cvmDd6"
+    },
+    {
+      "_id": "mock_1777775324728",
+      "email": "test@example.com",
+      "name": "Test User",
+      "password": "$2a$10$0r2lv39/i5YkypAsUOESAegUIA0.BP9Rh925ap17r5y6WhdFZZ.aa"
+    }
+  ],
+  "medicines": {
+    "mock_1777775324728": [
+      {
+        "_id": "med_1777775356291",
+        "userId": "mock_1777775324728",
+        "medicineName": "Metformin",
+        "dosage": "850mg",
+        "schedule": [
+          "morning"
+        ],
+        "adherenceLogs": [
+          {
+            "schedule": "morning",
+            "scheduledFor": "2026-05-03T02:30:00.000Z",
+            "takenAt": "2026-05-03T02:41:45.754Z",
+            "delayMinutes": 12,
+            "note": "Logged for Morning"
+          }
+        ],
+        "createdAt": "2026-05-03T02:29:16.291Z"
+      },
+      {
+        "_id": "med_1777775457690",
+        "userId": "mock_1777775324728",
+        "medicineName": "Pracetamol",
+        "dosage": "500mg",
+        "schedule": [
+          "morning"
+        ],
+        "adherenceLogs": [],
+        "createdAt": "2026-05-03T02:30:57.690Z"
+      },
+      {
+        "_id": "med_1777775618705",
+        "userId": "mock_1777775324728",
+        "medicineName": "Vitamin D3",
+        "dosage": "1000 IU",
+        "schedule": [
+          "afternoon"
+        ],
+        "adherenceLogs": [],
+        "createdAt": "2026-05-03T02:33:38.705Z"
+      }
+    ]
+  },
+  "feedback": []
+}

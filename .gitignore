@@ -1,0 +1,9 @@
+# Root ignores
+node_modules/
+**/node_modules/
+*.env
+.DS_Store
+dist/
+venv/
+__pycache__/
+*.pyc
